@@ -1,0 +1,72 @@
+var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wombat && globalThis._wb_wombat.local_init && globalThis._wb_wombat.local_init(name))||globalThis[name];};if(!globalThis.__WB_pmw){globalThis.__WB_pmw=function(obj){this.__WB_source=obj;return this;}}{
+let window = _____WB$wombat$assign$function_____("window");
+let self = _____WB$wombat$assign$function_____("self");
+let document = _____WB$wombat$assign$function_____("document");
+let location = _____WB$wombat$assign$function_____("location");
+let top = _____WB$wombat$assign$function_____("top");
+let parent = _____WB$wombat$assign$function_____("parent");
+let frames = _____WB$wombat$assign$function_____("frames");
+let opener = _____WB$wombat$assign$function_____("opener");
+var VT_JS_HREF = document.domain; //jQuery(document).attr('domain');
+var VT_JS_PROTOCAL  = window.location.protocol//jQuery(location).attr('protocol'); // http: or https:
+var VT_JS_DOMAIN = VT_JS_PROTOCAL+'//'+VT_JS_HREF+'/';// http://YOUR_DOMAIN/
+//Sub folder checking
+if(  VT_JS_HREF.toLowerCase() == 'vtechvco210.no-ip.org' 
+|| VT_JS_HREF.toLowerCase() == 'www.vtechkids.local' 
+|| VT_JS_HREF.toLowerCase() == 'www.vtechkids.ci' 
+|| VT_JS_HREF.toLowerCase() == 'www.vtechkids210trunk.mobile' 
+|| VT_JS_HREF.toLowerCase() == 'www.vtechkids210.mobile' 
+|| VT_JS_HREF.toLowerCase() == 'm.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www4.vtechkids.com'
+|| VT_JS_HREF.toLowerCase() == 'www5.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www6.vtechkids.com'
+|| VT_JS_HREF.toLowerCase() == 'www7.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www9.vtechkids.com'
+|| VT_JS_HREF.toLowerCase() == 'www8.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www11.vtechkids.com'
+|| VT_JS_HREF.toLowerCase() == 'www12.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www13.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www14.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www15.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www16.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www17.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www18.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www19.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www20.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www21.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www22.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www23.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www24.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www25.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www26.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www27.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www28.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www29.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'www30.vtechkids.com' 
+|| VT_JS_HREF.toLowerCase() == 'uat.vtechkids.com'
+|| VT_JS_HREF.toLowerCase() == 'www.vtechkids210.local'
+){
+	var VT_JS_ROOT_FOLDER = '';
+}else{
+	var VT_JS_ROOT_FOLDER = 'vtechkids_210/';
+}
+var VT_JS_SITE_URL = VT_JS_DOMAIN+VT_JS_ROOT_FOLDER; // http://YOUR_DOMAIN/SUB_FOLDER/
+}
+
+/*
+     FILE ARCHIVED ON 10:41:57 Jun 08, 2013 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 00:17:35 Dec 03, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.432
+  load_resource: 191.292 (2)
+  PetaboxLoader3.resolve: 96.029 (2)
+  PetaboxLoader3.datanode: 76.523 (2)
+  revisit.resolve: 99.752
+*/

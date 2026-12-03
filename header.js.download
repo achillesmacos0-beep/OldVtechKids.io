@@ -1,0 +1,38 @@
+var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wombat && globalThis._wb_wombat.local_init && globalThis._wb_wombat.local_init(name))||globalThis[name];};if(!globalThis.__WB_pmw){globalThis.__WB_pmw=function(obj){this.__WB_source=obj;return this;}}{
+let window = _____WB$wombat$assign$function_____("window");
+let self = _____WB$wombat$assign$function_____("self");
+let document = _____WB$wombat$assign$function_____("document");
+let location = _____WB$wombat$assign$function_____("location");
+let top = _____WB$wombat$assign$function_____("top");
+let parent = _____WB$wombat$assign$function_____("parent");
+let frames = _____WB$wombat$assign$function_____("frames");
+let opener = _____WB$wombat$assign$function_____("opener");
+function swap_banner(promo_banner_obj){for(var i in promo_banner_obj){var btns=promo_banner_obj[i].button;var d_obj=promo_banner_obj[i]._default;var default_img_id=d_obj.btn_id;var default_img=promo_banner_obj[i]._default.image;$("#"+default_img_id).attr("src",default_img);for(var key in btns){var btn_id=key;var img=document.createElement("img");img.src=btns[key];img.width="0px";img.height="0px";var src=document.getElementsByTagName("body")[0];src.appendChild(img);$('#'+btn_id).bind('mouseenter',function(){k=$(this).attr("id");thisImage=promo_banner_obj[i].button[k];$("#"+default_img_id).attr("src",thisImage);});$('#'+btn_id).bind('mouseleave',function(){$("#"+default_img_id).attr("src",default_img);});}}}
+function assign_over(){$(".headnav_nav_item").bind('mouseenter',function(){$(this).children('.sub_item_package').css('visibility','visible');var d_height=$(this).children('.sub_item_package').children('.sub_item_wrap').height();var d_width=$(this).children('.sub_item_package').children('.sub_item_wrap').width();d_width+=50;$(this).children('.sub_item_package').animate({height:d_height+"px",width:d_width+"px"},400,function(){});});$(".headnav_nav_item").bind('mouseleave',function(){$(this).children('.sub_item_package').css('width','0px');$(this).children('.sub_item_package').css('height','0px');$(this).children('.sub_item_package').css('visibility','hidden');});}
+function holiday_header_sign_up(){var regex=/^([a-zA-Z0-9_\.\-\+])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;var email=$("#top_email").val();var btn_img_tmp=$("#headnav_signup_btn_img").attr('src');$("#headnav_signup_btn_img").attr('src',VT_JS_SITE_URL+'assets/images/new_theme/2013Nav/ajax-loader.gif');$("#headnav_signup_btn_img").css('margin-top','5px');if(regex.test(email)){$.ajax({type:"POST",url:VT_JS_SITE_URL+"rest/clubvtech_ws/holiday_sign_up/",data:{'si_c_cemail':email},dataType:"JSON",success:function(obj)
+{if(!obj.valid){holiday_header_error_dialog(obj);}else{var suc_id='holiday_sign_up_success';var _html='<div id="'+suc_id+'"></div>';$("#holiday_sign_up_border").html(_html);mboxDefine(suc_id,"home_clubvtech_confirm");mboxUpdate("home_clubvtech_confirm");}
+$("#headnav_signup_btn_img").css('margin-top','0px');$("#headnav_signup_btn_img").attr('src',btn_img_tmp);}});}else{var obj={"msg":"Please enter a valid email address.","title":"Signup Process Alert"};holiday_header_error_dialog(obj);$("#headnav_signup_btn_img").css('margin-top','0px');$("#headnav_signup_btn_img").attr('src',btn_img_tmp);}}
+function holiday_header_error_dialog(obj){$("#holiday_header_error_msg").html(obj.msg);$("#holiday_header_form_error_dialog").dialog({modal:false,title:obj.title,buttons:{'OK':function(){$(this).dialog("close");return true;}},width:500,height:"auto"});}
+}
+
+/*
+     FILE ARCHIVED ON 01:36:47 Jul 02, 2013 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 00:17:36 Dec 03, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 6.388
+  captures_list: 0.696
+  exclusion.robots: 0.107
+  exclusion.robots.policy: 0.094
+  esindex: 0.012
+  cdx.remote: 20.643
+  LoadShardBlock: 436.819 (3)
+  PetaboxLoader3.resolve: 266.036 (3)
+  PetaboxLoader3.datanode: 352.7 (4)
+  load_resource: 230.816
+*/

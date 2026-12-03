@@ -1,0 +1,60 @@
+#headnav_wrap{width:990px;height:116px;position:relative;margin-bottom:15px}#headnav_topnav_wrap{width:990px;height:120px;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/top_bg.png") no-repeat scroll top center transparent}#headnav_logo_wrap{width:106px;height:91px;float:left;margin-left:22px;margin-right:8px;margin-top:18px}#headnav_slogan_wrap{color:#FFF;float:left;font-size:14px;font-weight:bold;height:30px;line-height:28px;margin-left:25px;margin-top:10px;width:450px}#headnav_slogan_wrap
+a{text-decoration:none;color:#FFF;line-height:28px;font-size:17px;font-weight:bold}#headnav_topright_wrap{float:right;width:auto;height:25px;border-bottom-left-radius:5px;margin-right:4px}#headnav_topright_wrap
+ul{display:block;margin-top:5px}#headnav_topright_wrap ul li
+a{text-decoration:none;color:#FFF;font-size:11px}#headnav_topright_wrap ul
+li{display:inline-block;float:right;height:10px;line-height:10px;padding-left:5px;padding-right:5px}#headnav_topright_wrap ul
+li.headnav_topright_subitem{border-right:1px solid #FFF}#headnav_topright_wrap ul li
+img{margin-top: -2px;float:left}#headnav_topright_wrap ul li
+span{display:block;float:left;padding-left:3px}#headnav_main_nav_wrap{float:left;height:30px;margin-top:4px;width:655px}#headnav_main_nav_wrap
+ul{display:block;height:30px}#headnav_main_nav_wrap ul
+li{float:left;border-left:1px solid #fff;height:30px;line-height:30px;width:auto}#headnav_main_nav_wrap ul li .sub_item_wrap
+.sub_item_top{width:632px;height:9px;float:left;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/submenu_shop_bg_top.png") no-repeat scroll top left transparent}#headnav_main_nav_wrap ul li .sub_item_wrap
+.sub_item_top_201{width:201px !important;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/submenu_201_bg_top.png") no-repeat scroll top left transparent !important}#headnav_main_nav_wrap ul li .sub_item_wrap
+.sub_item_body{width:632px;height:auto;float:left;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/submenu_shop_bg_middle.png") repeat-y scroll top left transparent}#headnav_main_nav_wrap ul li .sub_item_wrap
+.sub_item_body_201{width:201px !important;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/submenu_201_bg_middle.png") repeat-y scroll top left transparent !important}#headnav_main_nav_wrap ul li .sub_item_wrap .sub_item_body
+.headnav_sub_item_wrap_first{background:none !important}#headnav_main_nav_wrap ul li .sub_item_wrap .sub_item_body
+.headnav_sub_item_wrap{min-height:auto;padding:0px
+5px 50px 8px;float:left;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/submenu_line_h.png") no-repeat scroll center left transparent}#headnav_main_nav_wrap ul li .sub_item_wrap .sub_item_body .headnav_sub_item_wrap
+ul{border:none;margin-left:15px;clear:both;padding-top:0px}#headnav_main_nav_wrap ul li .sub_item_wrap .sub_item_body .headnav_sub_item_wrap ul
+li{clear:both;padding-top:0px;padding-right:3px;padding-bottom:2px;height:17px;border:none;margin-left:-10px}#headnav_main_nav_wrap ul li .sub_item_wrap .sub_item_body .headnav_sub_item_wrap ul li
+a{color:#666;display:block;font-size:12px;font-weight:lighter;height:17px;padding-left:0;padding-right:0;text-decoration:none}#headnav_main_nav_wrap ul li .sub_item_wrap .sub_item_body .headnav_sub_item_wrap ul li a:hover{color:#0078C4;font-weight:lighter}.headnav_sub_item_title{font-weight:bold;height:20px !important;font-size:12px;margin-bottom:5px}#headnav_main_nav_wrap ul li .sub_item_wrap .sub_item_body
+.sub_item_body_banner_wrap{min-height:130px;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/submenu_line_v.png") no-repeat scroll center top transparent;position:relative}#headnav_main_nav_wrap ul li .sub_item_wrap .sub_item_body .sub_item_body_banner_wrap
+img{left: -13px;top: -28px;position:absolute}#headnav_main_nav_wrap ul li .sub_item_wrap
+.sub_item_bottom{width:632px;height:11px;float:left;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/submenu_shop_bg_bottom.png") repeat-y scroll top left transparent}#headnav_main_nav_wrap ul li .sub_item_wrap
+.sub_item_bottom_201{width:201px !important;background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/submenu_201_bg_bottom.png") repeat-y scroll top left transparent !important}#headnav_main_nav_wrap ul li
+a{color:#FFF;display:block;font-size:14px;font-weight:bold;height:30px;padding-left:27px;padding-right:28px;text-decoration:none}#headnav_main_nav_wrap ul
+li.first_item{border-left:none}#headnav_main_nav_wrap ul li a:hover{}#headnav_main_nav_wrap ul li:hover{position:relative}#headnav_main_nav_wrap ul li:hover>.nav_item_btn{color:#0078C5;background:#D9F1FC}#headnav_main_nav_wrap ul li
+.sub_item_bridge{border-left:1px solid #CCC;background:#D9F1FC;height:10px;position:absolute;z-index:998;top:0px;left:15px}#headnav_main_nav_wrap ul li
+.sub_item_package{visibility:hidden;position:absolute;left:-16px;z-index:999;top:30px}#headnav_main_nav_wrap ul li
+.sub_item_wrap{list-style:none outside none;position:absolute;z-index:997;*z-index:997;top:0px;left:15px;width:632px;height:auto}#headnav_search_wrap{border-bottom:1px solid #CCC;border-left:1px solid #CCC;border-radius:8px 8px 8px 8px;border-top:1px solid #CCC;float:right;height:18px;margin-right:18px;margin-top:0;width:169px;background-color:#FFF;padding-left:5px!important}#headnav_search_wrap
+input{border:medium none;display:inline-block;height:16px;width:148px;float:left;color:#999}#headnav_search_btn_wrap{width:14px;height:15px;float:left;height:18px;border-bottom-right-radius:5px;border-top-right-radius:5px;background:#fff}#headnav_search_btn{background:url("/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/new_theme/2013Nav/search_zoom.png") no-repeat scroll center center #FFF;border-bottom-right-radius:5px;border-right:1px solid #CCC;border-top-right-radius:5px;display:block;height:18px;padding-left:3px;padding-right:3px;text-decoration:none;width:14px}#headnav_notice_bar_wrap{float:right;height:45px;left:190px;margin-right:4px;position:absolute;top:71px;width:796px;z-index: -10}#headnav_notice_bar_wrap
+a{display:block;width:796px;height:45px;cursor:pointer}.abstract_banner_wrap{display:block;float:right;height:42px;margin-right:0px;width:560px}.abstract_banner_wrap
+a{display:block;height:42px;width:560px;text-indent:-9999px}.abstract_banner_wrap_full{width:800px !important}.abstract_banner_wrap_full
+a{width:800px !important}.headnav_signup_wrap{display:block;float:right;height:42px;margin-right:2px;width:230px}.headnav_signup_input{background-color:#FFF;border-bottom:1px solid #CCC;border-left:1px solid #CCC;border-radius:8px 8px 8px 8px;border-top:1px solid #CCC;display:block;float:left;height:18px;margin-left:20px;margin-top:15px;width:122px;padding:0
+1px 0 5px!important}.headnav_signup_input
+input{border:medium none;color:#999;display:inline-block;float:left;height:16px;width:120px}.headnav_signup_wrap
+a{display:block;float:left;margin-left:5px;margin-top:15px}#holiday_sign_up_success{width:233px;height:69px;background:url('/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/default/holiday_special/ClubVTechThank.png') no-repeat 0 0}@font-face{font-family:'GothamRndMedium';src:url('/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/default/product_details/2013/font/GothamRnd-Medium.otf');src:url('/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/default/product_details/2013/font/GothamRnd-Medium.otf#iefix') format('embedded-opentype'),
+url('/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/default/product_details/2013/font/GothamRnd-Medium.woff') format('woff'),
+url('/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/default/product_details/2013/font/GothamRnd-Medium.ttf') format('truetype'),
+url('/web/20130702021902im_/http://cdn.vtechkids.com/assets/images/default/product_details/2013/font/GothamRnd-Medium.svg#omnes_att_mediumregular') format('svg');font-weight:normal;font-style:normal}.FontGothamRndMedium{font-family:GothamRndMedium;font-weight:bold;font-size:16px}
+/*
+     FILE ARCHIVED ON 02:19:02 Jul 02, 2013 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 00:17:35 Dec 03, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 3.157
+  captures_list: 0.742
+  exclusion.robots: 0.115
+  exclusion.robots.policy: 0.099
+  esindex: 0.01
+  cdx.remote: 17.174
+  LoadShardBlock: 358.716 (3)
+  PetaboxLoader3.datanode: 132.448 (4)
+  PetaboxLoader3.resolve: 343.962 (2)
+  load_resource: 159.901
+*/

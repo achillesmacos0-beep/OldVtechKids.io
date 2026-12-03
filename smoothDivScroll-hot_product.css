@@ -1,0 +1,163 @@
+/* You can alter this CSS in order to give SmoothDivScroll your own look'n'feel */
+
+/* Invisible left hotspot */
+div.scrollingHotSpotLeft
+{
+	/* The hotspots have a minimum width of 100 pixels and if there is room the will grow
+    and occupy 15% of the scrollable area (30% combined). Adjust it to your own taste. */
+	margin-top: 38px;
+    min-width: 53px;
+	width: 10%;
+	height: 77px;
+	/* There is a big background image and it's used to solve some problems I experienced
+    in Internet Explorer 6. */
+    background-image: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/big_transparent.gif);
+	background-repeat: repeat;
+	background-position: center center;
+	position: absolute;
+	z-index: 200;
+	left: -10px;
+	/*  The first url is for Firefox and other browsers, the second is for Internet Explorer */
+	/* cursor: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/cursors/cursor_arrow_left.cur), url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/cursors/cursor_arrow_left.cur),w-resize; */
+	-ms-filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF); /* IE8 */   
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF);   /* IE6 & 7 */		
+}
+
+/* Visible left hotspot */
+div.scrollingHotSpotLeftVisible
+{
+	/*background-image: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/arrow_left.gif);*/				
+	background: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/leftArrow.png) no-repeat 0 0px;
+	width: 53px;
+	height: 77px;
+	opacity: 1; /* Standard CSS3 opacity setting */
+	-moz-opacity: 1; /* Opacity for really old versions of Mozilla Firefox (0.9 or older) */
+	filter: alpha(opacity = 100); /* Opacity for Internet Explorer. */
+	zoom: 1; /* Trigger "hasLayout" in Internet Explorer 6 or older versions */
+	-ms-filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF); /* IE8 */   
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF);   /* IE6 & 7 */		
+}
+div.scrollingHotSpotLeftVisible:hover
+{
+	/*background-image: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/arrow_left.gif);*/				
+	background: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/leftArrow.png) no-repeat 0 -77px;
+	width: 53px;
+	height: 77px;
+	opacity: 1; /* Standard CSS3 opacity setting */
+	-moz-opacity: 1; /* Opacity for really old versions of Mozilla Firefox (0.9 or older) */
+	filter: alpha(opacity = 100); /* Opacity for Internet Explorer. */
+	zoom: 1; /* Trigger "hasLayout" in Internet Explorer 6 or older versions */
+	-ms-filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF); /* IE8 */   
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF);   /* IE6 & 7 */		
+}
+
+/* Invisible right hotspot */
+div.scrollingHotSpotRight
+{
+    margin-top: 38px;
+	min-width: 53px;
+	width: 10%;
+	height: 100%;
+    background-image: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/big_transparent.gif);
+	background-repeat: repeat;
+	background-position: center center;
+	position: absolute;
+	z-index: 200;
+	right: -10px;
+	/* cursor: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/cursors/cursor_arrow_right.cur), url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/cursors/cursor_arrow_right.cur),e-resize; */
+	-ms-filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF); /* IE8 */   
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF);   /* IE6 & 7 */	
+}
+
+/* Visible right hotspot */
+div.scrollingHotSpotRightVisible
+{
+	/*background-image: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/arrow_right.gif);*/
+	background: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/rightArrow.png) no-repeat 0 0px;				
+	opacity: 1;
+	filter: alpha(opacity = 100);
+	-moz-opacity: 1;
+	zoom: 1;
+	width: 53px;
+	height: 77px;
+	-ms-filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF); /* IE8 */   
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF);   /* IE6 & 7 */		
+}/* Visible right hotspot */
+div.scrollingHotSpotRightVisible:hover
+{
+	/*background-image: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/arrow_right.gif);*/
+	background: url(/web/20130608083303im_/http://cdn.vtechkids.com/assets/js/SmoothDivScroll/images/rightArrow.png) no-repeat 0 -77px;				
+	opacity: 1;
+	filter: alpha(opacity = 100);
+	-moz-opacity: 1;
+	zoom: 1;
+	width: 53px;
+	height: 77px;
+	-ms-filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF); /* IE8 */   
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#00FFFFFF,endColorstr=#00FFFFFF);   /* IE6 & 7 */		
+}
+
+
+/* The scroll wrapper is always the same width and height as the containing element (div).
+   Overflow is hidden because you don't want to show all of the scrollable area.
+*/
+div.scrollWrapper
+{
+	position: relative;
+	overflow: hidden;
+    margin-left: 42px;
+	width: 823px;
+	/*height: 100%;*/
+	height: 150px;
+	padding-top: 8px;
+	/*padding-top: 10px;*/
+}
+
+div.scrollableArea
+{
+	position: relative;
+	width: 100%;
+	height: 100%;
+}
+
+#makeMeScrollable
+{
+    padding-top: 53px;
+	width:100%;
+	height: 145px;
+	position: relative;	
+}
+
+#makeMeScrollable div.scrollableArea div
+{
+	position: relative;
+	float: left;
+	margin: 0;
+	padding: 0;
+}
+.hot_product
+{
+    font-family: inherit;
+    font-size: 100%;
+    font-style: inherit;
+    font-weight: inherit;
+    margin: 0;
+    outline: 0 none;
+    padding: 0;
+}
+/*
+     FILE ARCHIVED ON 08:33:03 Jun 08, 2013 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 00:17:35 Dec 03, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.619
+  load_resource: 487.789 (2)
+  PetaboxLoader3.resolve: 315.36 (2)
+  PetaboxLoader3.datanode: 104.601 (2)
+  revisit.resolve: 245.754
+*/

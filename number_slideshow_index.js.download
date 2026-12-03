@@ -1,0 +1,71 @@
+var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wombat && globalThis._wb_wombat.local_init && globalThis._wb_wombat.local_init(name))||globalThis[name];};if(!globalThis.__WB_pmw){globalThis.__WB_pmw=function(obj){this.__WB_source=obj;return this;}}{
+let window = _____WB$wombat$assign$function_____("window");
+let self = _____WB$wombat$assign$function_____("self");
+let document = _____WB$wombat$assign$function_____("document");
+let location = _____WB$wombat$assign$function_____("location");
+let top = _____WB$wombat$assign$function_____("top");
+let parent = _____WB$wombat$assign$function_____("parent");
+let frames = _____WB$wombat$assign$function_____("frames");
+let opener = _____WB$wombat$assign$function_____("opener");
+function ga_tracking(event_name,page_name,tracking_name,is_ga_tracking){if(is_ga_tracking){_gaq.push([event_name,page_name,tracking_name]);}}
+jQuery.fn.isChildOf=function(b){return(this.parents(b).length>0);};function popcart(){$("#popup_cart").css("visibility","visible");$("#popup_cart_body").scrollTop($("#popup_cart_body").height()+600);}
+function closecart(){$("#popup_cart").css("visibility","hidden");}
+function popup_cart_event_bind(){$('#pop_up_cart_btn').bind('click',function(){popcart();});$('.close_to_cart').bind('click',function(){closecart();});$('#popup_cart').mouseenter(function(){$('.close_to_cart').unbind('click');});$('#popup_cart').mouseleave(function(){$('.close_to_cart').bind('click',function(){closecart();});});}
+$(document).ready(function(){popup_cart_event_bind();$("#header_brand_bar_div").scrollable({steps:1,speed:200});$("#copyright_about_vtech").hover(function(){var ofst=$("#copyright_about_vtech").offset();ofst.top-=$("#about_vtech_menu").height();$("#about_vtech_menu").css({opacity:0.9}).fadeIn('fast');$("#about_vtech_menu").offset(ofst);},function(){$("#about_vtech_menu").fadeOut('fast');});var cart_option_dialog=$('<div></div>').dialog({autoOpen:false,title:'Cart',position:'center'});$(".cart, .cart_v2").click(function(e){var ws_function="product_add";if(this.title!=undefined){var title_txt=this.title;title_txt=title_txt.toLowerCase();switch(title_txt){case'replacement':ws_function="replacement_product_add";break;}}
+var rest_url="";var add_cart_url=this.href;var marker="/cart/add/";var start=add_cart_url.indexOf(marker,0);if(start>=0){var end=add_cart_url.indexOf("/",start+marker.length);if(end<0){end=add_cart_url.length;}
+var site_root_domain=add_cart_url.substring(0,start);var rest_url=site_root_domain+"/rest/product_ws/"+ws_function+"/product/"+add_cart_url.substring(start+marker.length,end)+"/format/json";}
+if(rest_url.length>0){var tmp_attr=$(this).attr("href");var obj_tmp=$(this);obj_tmp.attr("href","javascript:void(0);");var cart_url=add_cart_url.substring(0,start)+'/cart';$.ajax({url:rest_url,dataType:"json",success:function(data){$("#header_cart_qty_text").text(data["cart_qty"]+(data["cart_qty"]>1?" items":" item"));$("#header_cart_total_text").text("$"+data["cart_price"]);if($("#glance_cart_qty_text")!=undefined){$("#glance_cart_qty_text").html(data["cart_qty"]);}
+if(data["code"]==0){$.ajax({url:site_root_domain+"/rest/product_ws/refresh_popup_cart_html",dataType:"json",success:function(rtn){$("#header_cart").html(rtn["html"]);popcart();popup_cart_event_bind();obj_tmp.attr("href",tmp_attr);},error:function(rtn){obj_tmp.attr("href",tmp_attr);}});}
+else{obj_tmp.attr("href",tmp_attr);cart_option_dialog.html(data.message).dialog({buttons:{"Close":function(){$(this).dialog("close");}}}).dialog("open");}
+return false;},error:function(){obj_tmp.attr("href",tmp_attr);cart_option_dialog.html("failed to add product to cart, please try again.").dialog({buttons:{"Close":function(){$(this).dialog("close");}}}).dialog("open");return false;}});return false;}
+else{return true;}});$(".do_preorder").click(function(e){var rest_url="";var add_cart_url=this.href;var marker="/cart/add_pre_order/";var start=add_cart_url.indexOf(marker,0);if(start>=0){var end=add_cart_url.indexOf("/",start+marker.length);if(end<0){end=add_cart_url.length;}
+var rest_url=add_cart_url.substring(0,start)+"/rest/product_ws/product_pre_order_add/product/"+add_cart_url.substring(start+marker.length,end)+"/format/json";}
+if(rest_url.length>0){var tmp_attr=$(this).attr("href");var obj_tmp=$(this);obj_tmp.attr("href","javascript:void(0);");var return_url=add_cart_url.substring(0,start)+'/clubvtech/main';$.ajax({url:rest_url,dataType:"json",success:function(data){if(data["code"]==1){data_pack=data.data;action_uri='rest/product_ws/do_reservation/';call_back=do_reservation_call_back;display_reservation_dialog('reserve',data.message,data.html,data_pack,action_uri,call_back);}
+obj_tmp.attr("href",tmp_attr);return false;},error:function(){cart_preorder_option_dialog.html("failed to add product to cart, please try again.").dialog({buttons:{"Close":function(){$(this).dialog("close");}}}).dialog("open");obj_tmp.attr("href",tmp_attr);return false;}});return false;}else{return true;}});$(".do_priororder").click(function(e){var rest_url="";var add_cart_url=this.href;var marker="/cart/add/";var start=add_cart_url.indexOf(marker,0);if(start>=0){var end=add_cart_url.indexOf("/",start+marker.length);if(end<0){end=add_cart_url.length;}
+var rest_url=add_cart_url.substring(0,start)+"/rest/product_ws/product_add/product/"+add_cart_url.substring(start+marker.length,end)+"/format/json";}
+if(rest_url.length>0){var tmp_attr=$(this).attr("href");var obj_tmp=$(this);obj_tmp.attr("href","javascript:void(0);");var cart_url=add_cart_url.substring(0,start)+'/cart';$.ajax({url:rest_url,dataType:"json",success:function(data){$("#header_cart_qty_text").text(data["cart_qty"]+(data["cart_qty"]>1?" items":" item"));$("#header_cart_total_text").text("$"+data["cart_price"]);if($("#glance_cart_qty_text")!=undefined){$("#glance_cart_qty_text").html(data["cart_qty"]);}
+if(data["code"]==0){cart_option_dialog.html(data.message).dialog({buttons:{"Go to Cart":function(){$(this).dialog("close");window.parent.location=cart_url;},"Continue Shopping":function(){$(this).dialog("close");}}}).dialog("open");}else if(data["code"]==-6){display_login_dialog('login_box','Login Required',data.html,data.data,'rest/clubvtech_ws/vtech_account_auth/',dialog_login_callback);}else{cart_option_dialog.html(data.message).dialog({buttons:{"Close":function(){$(this).dialog("close");}}}).dialog("open");}
+obj_tmp.attr("href",tmp_attr);return false;},error:function(){cart_option_dialog.html("failed to add product to cart, please try again.").dialog({buttons:{"Close":function(){$(this).dialog("close");}}}).dialog("open");obj_tmp.attr("href",tmp_attr);return false;}});return false;}
+else{return true;}});$("ul.sf-menu").superfish({animation:{height:'show'},delay:600});});function ltrim(instr){return instr.replace(/^[\s]*/gi,"");}
+function rtrim(instr){return instr.replace(/[\s]*$/gi,"");}
+function trim(instr){instr=ltrim(instr);instr=rtrim(instr);return instr;}
+function checkEmail(email){var filter=/^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;if(!filter.test(email)){return false;}
+return true;}
+function display_reservation_dialog(id,title,form_html,data_pack,action_uri,call_back){var cart_preorder_option_dialog=$('<div id="'+id+'"></div>').dialog({autoOpen:false,title:'Waiting List',position:'center',width:500});var form_html=form_html;var data_pack=data_pack;data_pack=jQuery.parseJSON(data_pack);site_url=data_pack.site_url;cart_preorder_option_dialog.html(form_html).dialog({buttons:{"Submit":function(){do_reservation(site_url+action_uri,'format/json',call_back,true);},"Cancel":function(){$(this).dialog("close");}}}).dialog("open");}
+function do_reservation(path,format,callback,showLoader,loader_id){var parameters='';var method='POST';var url=path+format;$("input[name=email_dialog]").each(function(idx){email=$(this).val();});$("input[name=client_name_dialog]").each(function(idx){client_name=$(this).val();});$("input[name=qty_dialog]").each(function(idx){qty=$(this).val();});$("input[name=product_id]").each(function(idx){product_id=$(this).val();});parameters+='email='+encodeURIComponent(email);parameters+='&client_name='+encodeURIComponent(client_name);parameters+='&qty='+qty;parameters+='&product_id='+product_id;if(trim(email)==''){alert("Please input Your Email");return false;}
+if(!checkEmail(email)){alert('Please provide a valid email address');return false;}
+if(trim(client_name)==''){alert("Please input Your Name");return false;}
+if(trim(qty)==''){alert("Please input Qty Desired");return false;}
+if(isNaN(qty)){alert("Please input valid Qty Desired");return false;}
+$(".ui-dialog-buttonset").css({'display':'none'});ajaxRequest(url,parameters,callback,method,showLoader,loader_id);}
+function do_reservation_call_back(jsonObj){var success=false;var msg=jsonObj.message;var product_name=jsonObj.product_name;$('.error_msg_dialog').html(msg);if(jsonObj.success==1){$('#reserve').dialog("close");success=true;var reserve_callback_dialog=$('<div></div>').dialog({autoOpen:false,title:'Waiting List Confirmation',position:'center',width:500});var html='';html='<div style="color:red; text-align:center;">';html+='Thank you for joining the waiting list for the:';html+='<br><br>';html+='<b>'+product_name+'</b>';html+='<br><br>';html+='You will be notified shortly once product becomes available.  ';html+='</div>';reserve_callback_dialog.html(html).dialog({buttons:{"Close":function(){$(this).dialog("close");}}}).dialog("open");}else{$(".ui-dialog-buttonset").css({'display':'block'});}
+return success;}
+function display_login_dialog(id,title,form_html,data_pack,action_uri,call_back){var login_form_dialog=$('<div id="'+id+'"></div>').dialog({autoOpen:false,title:title,position:'center',minHeight:350,minWidth:350});var form_html=form_html;var data_pack=data_pack;data_pack=jQuery.parseJSON(data_pack);site_url=data_pack.site_url;success_code=data_pack.login_success_code;login_form_dialog.html(form_html).dialog({buttons:{"Login":function(){dialog_login(site_url+action_uri,'format/json',success_code,dialog_login_callback,true);},"Cancel":function(){$(this).dialog("close");}}}).dialog("open");}
+function dialog_login(path,format,success_code,callback,showLoader,loader_id){var parameters='';var method='POST';var url=path+format;$("input[name=email_dialog]").each(function(idx){email=$(this).val();});$("input[name=password_dialog]").each(function(idx){password=$(this).val();});$(".ui-dialog-buttonset").css({'display':'none'});parameters+='&e='+encodeURIComponent(email);parameters+='&pw='+encodeURIComponent(password);parameters+='&success_code='+success_code;ajaxRequest(url,parameters,callback,method,showLoader,loader_id);}
+function dialog_login_callback(jsonObj){var success=false;var msg=jsonObj.msg;$('.error_msg_dialog').html(msg);if(jsonObj.code==0){success=true;setTimeout("location.reload();",500);}else{$(".ui-dialog-buttonset").css({'display':'block'});}
+return success;};jQuery(document).ready(function(){$('#facebook_content').html('<iframe id="facebook" name="facebook" src="https://web.archive.org/web/20130608085019/http://www.facebook.com/plugins/likebox.php?href=http%3A%2F%2Fwww.facebook.com%2Fvtechtoys&amp;width=276&amp;colorscheme=light&amp;show_faces=false&amp;stream=true&amp;header=false&amp;height=290" scrolling="no" frameborder="0" style="border:none; overflow:hidden; width:268px; height:290px;" allowTransparency="true"></iframe>');});;function vt_slideshow(){var SS_BASE_PATH='';$('#homebanner').number_slideshow({slideshow_autoplay:'enable',slideshow_time_interval:'5000',slideshow_window_background_color:'#fff',slideshow_window_padding:'0',slideshow_window_width:'754',slideshow_window_height:'316',slideshow_border_size:'0',slideshow_border_color:'#060',slideshow_show_button:'enable',slideshow_show_title:'disable',slideshow_button_text_color:'#fff',slideshow_button_background_color:'#003',slideshow_button_current_background_color:'#666',slideshow_button_border_color:'#060',slideshow_loading_gif:SS_BASE_PATH+'assets/js/slideshow/loading.gif',slideshow_button_border_size:'0'});return false;}
+jQuery(document).ready(function(){vt_slideshow();});
+}
+
+/*
+     FILE ARCHIVED ON 08:50:19 Jun 08, 2013 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 00:17:37 Dec 03, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 2.096
+  captures_list: 0.713
+  exclusion.robots: 0.145
+  exclusion.robots.policy: 0.132
+  esindex: 0.01
+  cdx.remote: 11.094
+  LoadShardBlock: 168.06 (3)
+  PetaboxLoader3.datanode: 183.049 (5)
+  PetaboxLoader3.resolve: 194.094 (2)
+  load_resource: 275.015 (2)
+  revisit.resolve: 197.067
+*/

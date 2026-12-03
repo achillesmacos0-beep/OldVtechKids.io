@@ -1,0 +1,90 @@
+.number_slideshow {
+    display: none;
+    position: relative;
+    padding: 0;
+    margin: 0;
+    line-height: 20px;
+    font-size: 11px;
+    font-family: Arial, Helvetica, Sans-Serif;
+    width: 754px;
+    height: 316px;
+}
+.number_slideshow .number_slideshow_nav {
+    position: absolute;
+    padding: 0;
+    bottom: 8px;
+    left: 50%;
+    /*margin: 0 auto;
+    left: 8px;
+    bottom: 8px;*/
+	/*left: 50px;*/
+}
+.number_slideshow .number_slideshow_nav li {
+    /* float: left; */
+    display: inline-block;
+    position: relative;
+    margin-left: 6px;
+	*width: inherit;
+	*height:inherit;
+    /*
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+    -webkit-box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+    -moz-box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+    -o-box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+    -khtml-box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+    */
+}
+.number_slideshow .number_slideshow_nav li a {
+    padding-left: 8px;
+    padding-right: 8px;
+}
+.number_slideshow ul {
+    margin: 0;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.number_slideshow ul li {
+    position: absolute;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -o-border-radius: 5px;
+    -khtml-border-radius: 5px;
+}
+.number_slideshow ul li p {
+    position: absolute;
+    margin: 0;
+    padding-left: 5px;
+    padding-right: 5px;
+    top: 0px;
+    left: 0px;
+    font-size: 13px;
+    line-height: 23px;
+    filter: alpha(opacity=60);
+    opacity: 0.6;
+}
+.number_slideshow ul li a {
+    text-decoration: none;
+}
+.number_slideshow ul li a img {
+    border: none;
+}
+/*
+     FILE ARCHIVED ON 08:42:28 Jun 08, 2013 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 00:17:35 Dec 03, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 7.346
+  load_resource: 281.497 (2)
+  PetaboxLoader3.resolve: 132.889 (2)
+  PetaboxLoader3.datanode: 54.459 (2)
+  revisit.resolve: 149.692
+*/
